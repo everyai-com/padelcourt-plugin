@@ -1,0 +1,14 @@
+{
+  "name": "padelcourt",
+  "description": "PadelCourt: Plan padel sessions.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "padelcourt",
+      "source": "./",
+      "description": "Plan padel sessions: find courts, quote session, membership break-even, build booking request, match reminders, week plan."
+    }
+  ]
+}

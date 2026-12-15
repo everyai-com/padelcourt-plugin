@@ -1,0 +1,32 @@
+{
+  "name": "padelcourt",
+  "version": "1.0.0",
+  "description": "Plan padel sessions: find courts, quote session, membership break-even, build booking request, match reminders, week plan.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://padel-court.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/padelcourt-plugin",
+  "license": "MIT",
+  "keywords": [
+    "booking",
+    "break-even",
+    "build",
+    "courts",
+    "find",
+    "match",
+    "membership",
+    "plan",
+    "quote",
+    "reminders",
+    "request",
+    "session",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "PadelCourt",
+  "documentationUrl": "https://padel-court.magicteams.ai/",
+  "supportUrl": "https://padel-court.magicteams.ai/support",
+  "privacyPolicyUrl": "https://padel-court.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://padel-court.magicteams.ai/terms"
+}
