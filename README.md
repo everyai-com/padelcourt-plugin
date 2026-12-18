@@ -4,14 +4,8 @@ Plan padel sessions. A Claude plugin by Magicteams AI that connects the PadelCou
 
 Tools: Find courts, Quote session, Membership break-even, Build booking request, Match reminders, Week plan.
 
-- Website: https://padel-court.magicteams.ai/
-- Privacy: https://padel-court.magicteams.ai/privacy
-- Terms: https://padel-court.magicteams.ai/terms
-- Support: https://padel-court.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/padelcourt-plugin
-/plugin install padelcourt@padelcourt
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.

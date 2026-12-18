@@ -1,6 +1,6 @@
 {
   "name": "padelcourt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan padel sessions: find courts, quote session, membership break-even, build booking request, match reminders, week plan.",
   "author": {
     "name": "Magicteams AI"
